@@ -1,0 +1,15 @@
+{
+    "id": "ShopFilter",
+    "name": "ShopFilter",
+    "display_name": "ShopFilter",
+    "author": ["NickTG"],
+    "description": "Pick one thing for the shop to sell: Jokers, Tarots, Planets, Spectrals, playing cards, or packs of one kind. The normal shop layout stays, and every slot (card row and pack slots) sells it; vouchers stay. Read when a run starts.",
+    "prefix": "shopf",
+    "main_file": "ShopFilter.lua",
+    "priority": 0,
+    "badge_colour": "0047AB",
+    "version": "0.3.0",
+    "dependencies": [
+        "Steamodded (>=1.0.0~BETA-1620a)"
+    ]
+}
